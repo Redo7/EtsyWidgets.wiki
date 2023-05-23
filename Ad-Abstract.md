@@ -65,7 +65,7 @@
 
 `Font name` - Name of the font you want to use. You can find the list of available fonts on [fonts.google.com](https://fonts.google.com)
 
-`Font size` - Font size in pixels
+`Font size` - Font size in pixels. This also changes the scale of the widget.
 
 `Font weight` - How thick should the font be? (Value 100-1000)
 
