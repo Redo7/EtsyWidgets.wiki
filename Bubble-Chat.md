@@ -52,12 +52,8 @@
 
 `Sub Icon BG` - Color used for the sub icon's background. Make it fit your sub badges for best look!
 
-`` - 
-
-`` - 
-
-`` - 
-`` - 
+> [!TIP]
+> You can click on the colored circle on the left of the color code to open a color picker.
 
 # Auto Delete Messages
 
