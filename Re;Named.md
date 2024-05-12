@@ -11,11 +11,9 @@ In order to change the behavior to use individual configurations, go to `Widget 
 
 ## Individual settings that may need explaining
 ### Box \# 
-#### Gap
-Only visible if `Text align:` is set to `Left / Center / Right`
+`Gap` - Only visible if `Text align:` is set to `Left / Center / Right`
 
-#### Box text overflow
-Should the text be visible outside the box (during animations)?
+`Box text overflow` - Should the text be visible outside the box (during animations)?
 
 #### How does `Padding (Top/Right/Bottom/Left)` work
 Ex. `0px 30px 0px 30px`
