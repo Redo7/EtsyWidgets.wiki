@@ -1,7 +1,6 @@
-# The very first thing you should do after installing the widget is going into the `Image Assets` group and removing unwanted images.
-This will hide the label from the widget.
-
-To bring it back simply upload the images back.
+> [!IMPORTANT]
+> The very first thing you should do after installing the widget is going into the `Image Assets` group and removing unwanted images.
+This will hide the label from the widget. To bring it back simply re-upload the image.
 
 ### To assign a different label to a box, simply change it's `Event name:` value.
 You can find all the possible values [in this list](https://gist.github.com/Redo7/f5cc1d36e0cb3d4143e20703492a2467). Do note that most of these only contain the amount, without the username.
