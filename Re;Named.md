@@ -17,6 +17,8 @@ In order to change the behavior to use individual configurations, go to `Widget 
 #### How does `Padding (Top/Right/Bottom/Left)` work
 Ex. `0px 30px 0px 30px`
 
+![](https://i.imgur.com/YOzrpFe.png)
+
 Imagine an invisible border around the event box. Now assign the values in the order listed above to that border. So now the border is pushing the content inside of it; `0px` from `Top` and `Vottom` (text is vertically centered by default), and `30px` from the `Left` and `Right` side. If you change the `Right` value to `50px`, the border will shift the content on the right 50 pixels from it's edge.
 
 ### Amount Labels
