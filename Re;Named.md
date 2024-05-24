@@ -1,12 +1,17 @@
-> [!IMPORTANT]
-> The very first thing you should do after installing the widget is going into the `Image Assets` group and removing unwanted images.
-This will hide the label from the widget. To bring it back simply re-upload the image.
+# Re;Named Quickstart Guide
 
-### To assign a different label to a box, simply change it's `Event name:` value.
-You can find all the possible values [in this list](https://gist.github.com/Redo7/f5cc1d36e0cb3d4143e20703492a2467). Do note that most of these only contain the amount, without the username.
+### 1. Upload the images
+The very first thing you should do after installing the widget is going into the `Image Assets` group and uploading your images. This will make the boxes show up. Each of the `Box # Image` inputs takes settings from its respective `Box #` group.
 
-#### By default, the widget is using the values from the `Simple Setup` group.
-In order to change the behavior to use individual configurations, go to `Widget Setup` and change `Setup type:` from `Simple` to `Advanced`. After that each box can be customized to look different.
+### 2. Assign label types
+Go into the desired `Box #` group and assign it's `Event name:` value. You can find all the possible options [in this list](https://gist.github.com/Redo7/f5cc1d36e0cb3d4143e20703492a2467). Do note that most of these only contain the amount, without the username.
+
+### 3. Decide which setup type to use
+Go to the `Widget Setup` group, and change the `Setup type:` to one of the two options.
+`Simple` - Uses settings from the `Simple Setup` group for every box.
+`Advanced` - Uses settings from the respective `Box #` group for every box.
+
+### 4. Configure the widget to fit your needs
 
 ## Individual settings that may need explaining
 ### Box \# 
