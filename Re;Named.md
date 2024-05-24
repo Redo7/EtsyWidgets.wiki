@@ -1,3 +1,6 @@
+>[!IMPORTANT]
+>It's recommended to install the widget using the [widget.io](https://chromewebstore.google.com/detail/widgetio/fcgbjpajcfjnjgfdeookpnoefgcliljj) extension. For detailed installation process, read [Easy](https://gist.github.com/Redo7/5e5d9525adad476f6ab0f3f4262f112e) or [Manual](https://gist.github.com/Redo7/dc4b003710fc05655b14dd5ca257df32) setup.
+
 # Re;Named Quickstart Guide
 
 ### 1. Upload the images
