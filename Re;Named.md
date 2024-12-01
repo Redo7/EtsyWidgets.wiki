@@ -13,7 +13,7 @@ Go into the desired `Box #` group and assign it's `Event name:` value. You can f
 ### 3. Decide which setup type to use
 Go to the `Widget Setup` group, and change the `Setup type:` to one of the two options.
 `Simple` - Uses settings from the `Simple Setup` group for every box.
-`Advanced` - Uses settings from the respective `Box #` group for every box.
+`Advanced` - Uses settings from the respective `Box #` group for that box.
 
 ### 4. Configure the widget to fit your needs
 
