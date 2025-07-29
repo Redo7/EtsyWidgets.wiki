@@ -3,12 +3,11 @@
 
 # Re;Named Quickstart Guide
 
-### 1. Upload the images
-The very first thing you should do after installing the widget is going into the `Image Assets` group and uploading/unloading your images. This will show/hide the boxes. 
+### 1. Upload the images / videos
+The very first thing you should do after installing the widget is going into the `Image Assets` or `Video Assets` group and uploading/unloading your images/videos. This will show/hide the boxes. 
 
 ### 2. Assign label types
-Each of the `Box #` inputs takes the image from its respective `Box # image` input.
-Go into the desired `Box #` group and assign it's `Event name:` value. You can find all the possible options [in this list](https://gist.github.com/Redo7/f5cc1d36e0cb3d4143e20703492a2467). Do note that most of these only contain the amount, without the username.
+Open the `Events` group, and assign your desired event for each box.
 
 ### 3. Decide which setup type to use
 Go to the `Widget Setup` group, and change the `Setup type:` to one of the two options.
