@@ -6,8 +6,10 @@
 ### 1. Upload the images / videos
 The very first thing you should do after installing the widget is going into the `Image Assets` or `Video Assets` group and uploading/unloading your images/videos. This will show/hide the boxes. 
 
+If your version of the widget features a `Background resolution` dropdown in the `Widget Setup` group, change it depending on whether you use `@1x` or `@2x` images / videos
+
 ### 2. Assign label types
-Open the `Events` group, and assign your desired event for each box.
+Open the `Events` group, and assign your desired event for each box. They may already come pre-assigned, so just change them according to the image/video in the appropriate box
 
 ### 3. Decide which setup type to use
 Go to the `Widget Setup` group, and change the `Setup type:` to one of the two options.
