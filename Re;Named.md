@@ -18,6 +18,9 @@ Go to the `Widget Setup` group, and change the `Setup type:` to one of the two o
 
 ### 4. Configure the widget to fit your needs
 
+### 5. Hiding boxes
+To hide a box, simply click the `X` icon next to the asset corresponding to that box in the `Image Assets` / `Video Assets` group
+
 ## Individual settings that may need explaining
 ### Box \# 
 `Gap` - Only visible if `Text align:` is set to `Left / Center / Right`
