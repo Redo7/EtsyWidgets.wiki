@@ -1,6 +1,12 @@
 # Setup
 
-`Currency Symbol` - Symbol used in donation alerts
+`Multistream token:` - Token obtained from https://redo.graphics/multistream
+
+`Font name` - Name of the font you want to use. You can find the list of available fonts on [fonts.google.com](https://fonts.google.com)
+
+`Font size` - Font size in pixels. This also changes the scale of the widget.
+
+`User currency type:` `Code ex. USD` `Symbol ex. $`
 
 `User currency position` - Should the text in `Currency Symbol` be displayed `left of amount` or `right of amount`?
 
@@ -8,11 +14,9 @@
 * *Ascending* - Messages start appearing at the bottom and go up as other messages flow in
 * *Descending* - Messages start appearing at the top and go down as other messages flow in
 
-`Message gap` - How much pixels of empty space should be added between messages
+`Chat padding: (px)` - How many pixels of blank space should be added around the widget? This is used to prevent messages clipping outside of the widget bounds when they're animated in.
 
-`Stretch message background:`
-* *To 100% of widget width* - Force messages to always take up 100% of available space
-* *To fit message width* - Messages will only be the size of the their contents
+`Message gap` - How many pixels of empty space should be added between messages
 
 `# of messages visible simultaneously` - Maximum number of messages visible at the same time
 
@@ -21,8 +25,6 @@
 `Smooth scroll duration: (ms, 0 to disable)` - How quickly should the chat smoothly scroll in new messages?
 
 `Ignored users: (separated by comma)` - Users which messages you don't want to appear on the widget. Usernames separated by comma (ex. some-user, some-bot)
-
-`Show messages starting with "!"` - Should messages starting with "!" be visible on the widget?
 
 `Show pronouns` - Should pronouns be displayed next to the chatters username?
 * Requires the chatter to have logged in to [pronouns.alejo.io](https://pronouns.alejo.io/).
@@ -38,22 +40,41 @@
 
 `Animation Duration` - How long should the `In` and `Out` animations last? Measured in milliseconds. (1s = 1000ms)
 
-`Word Animation` - Animation used for message contents
+`Text animation:` `Fade in - Up` `Fade in` `Custom` `None` - Use pre-made text animation? Custom uses values used in the `X`, `Y`, `Scale`, `Scale X`, `Scale Y`, `Rotation`, `Skew`, `Opacity`, and `Font weight` fields.
 
-`Word Animation Duration` - How long should the word animation last? Measured in milliseconds. (1s = 1000ms)
+`Split text animation by:` `Characters` `Words`
 
-`Word Animation Offset` - What's the delay between the individual word animations? Each message content is split into `words` / `emotes` / `mentions`. This is the delay between each animation. Measured in milliseconds. (1s = 1000ms)
+`Text animation duration: (s)` -
 
-# Theme
+`Text animation offset: (s)` -
 
-`Theme:`
-* *Default* - Default theme
-* *Custom* - Uses colors from the fields below this dropdown
+`Text animation Easing:` - The easing function the text animation should use. For visual examples see https://gsap.com/docs/v3/Eases/
 
-`Sub Icon BG` - Color used for the sub icon's background. Make it fit your sub badges for best look!
+`Text Animation Easing: (custom)` - A custom easing function. Requires parameters to be provided. For example `elastic.out(1,0.4)`
 
-> [!TIP]
-> You can click on the colored circle on the left of the color code to open a color picker.
+`Animate message height from 0px` - Should the text be animated from 0 height?
+
+> [!IMPORTANT]
+> The fields below are the starting values of the animation.
+> The text will animate from the starting values to its defaults
+
+`X: (px)` - X (horizontal) offset
+
+`Y: (px)` - Y (vertical) Offset
+
+`Scale: (factor)` - X (horizontal) and Y (vertical) Scale
+
+`Scale X: (factor)` - X (horizontal) Scale
+
+`Scale Y: (factor)` - Y (verticl) Scale
+
+`Rotation: (degree)` - Angle
+
+`Skew: (degree)` - The tilt
+
+`Opacity: (%)` - How opaque should the text be at first
+
+`Font weight:` - How thick the font should be at first
 
 # Auto Delete Messages
 
@@ -61,15 +82,86 @@
 
 `Auto delete distance: (px)` - How many pixels before the edge of the widget box should the messages get deleted?
 
-# Typography
+# Role Icons
+`Subscriber icon source:` `None` `Avatar` `Badge` `Icon` - What type of icon should be used for the subscribers?
 
-`Font name` - Name of the font you want to use. You can find the list of available fonts on [fonts.google.com](https://fonts.google.com)
+`VIP icon source:` `None` `Avatar` `Badge` `Icon` - What type of icon should be used for the VIPs?
 
-`Font size` - Font size in pixels. This also changes the scale of the widget.
+`Moderator icon source:` `None` `Avatar` `Badge` `Icon` - What type of icon should be used for the moderators?
+
+`Broadcaster icon source:` `None` `Avatar` `Badge` `Icon` - What type of icon should be used for the broadcaster?
+
+`Badge size: (px)` - Size of the badges in pixels
+
+`Icon size: (px)` - Size of the icons in pixels
+
+`Sub Icon BG` - Color of the circle behind the subscriber's icon
+
+`VIP Icon BG` - Color of the circle behind the VIP's icon
+
+`Moderator Icon BG` - Color of the circle behind the moderator's icon
+
+`Broadcaster Icon BG` - Color of the circle behind the broadcaster's icon
+
+`Avatar size: (px)` - The size of the avatars in pixels
+
+# Theme
+
+`Chat theme:`
+* `Default` - Default theme for all platforms
+* `Default - Twitch` - Uses the default Twitch theme (blue) for all platforms
+* `Default - YouTube` - Uses the default YouTube theme (red) for all platforms
+* `Default - Kick` - Uses the default Kick theme (green) for all platforms
+* *Custom* - Uses colors from the fields below this dropdown
+
+###### On StreamElements you will find 3 sets of the same fields below. Each one serves the same purpose for the platform its written under.
+
+> [!TIP]
+> You can click on the colored circle on the left of the color code to open a color picker.
+
+`Username BG` - Username pill background
+
+`Username Text` - Username text color
+
+`Message BG` - Message bubble background
+
+`Message Text` - Message bubble text
+
+`Alert Username BG` - Alert username pill background
+
+`Alert Username Text` - Alert username text color
+
+`Alert Message BG` - Alert message bubble background
+
+`Alert Message Text` - Alert message bubble text
+
+`Alert Badge BG` - Alert heart detail background
+
+`Alert Badge Text` - Alert heart color
+
+# Messages
+
+`Stretch message background:`
+* *To 100% of widget width* - Force messages to always take up 100% of available space
+* *To fit message width* - Messages will only be the size of the their contents
+
+`Message word break:` `Break word` `Break all` - When a message reaches the end of the widget and is about to enter into a new line, should the entire word be moved, or should only the overflowing letters be moved?
+
+`Note:` The above setting does not work with text animations.
+
+`Show messages starting with "!"` - Should messages starting with "!" be visible on the widget?
 
 `Emote size` - Emote size in pixels
 
 `Emote only size` - Emote only message size in pixels
+
+`Emote quality:` `Low` `Medium` `High` - What quality should the emote images be loaded in?
+
+`Emote-only emote quality:` `Low` `Medium` `High` - What quality should the emote images be loaded in for emote only messages?
+
+> [!NOTE]
+> Higher quality settings may lead to longer load times for emotes.
+> Only the initial load will be longer, your browser will cache them, and then they will be displayed instantaneously.
 
 # Alerts
 
@@ -98,6 +190,43 @@
 `Alert sound` - Sound file playing when the alert happens
 
 `Alert sound volume` - How loud will the sound play. Set to 0 in order to mute
+
+`Follow sound` - Sound file playing when the follow/YouTube subscription alerts happen
+
+`Sub sound` - Sound file playing when the subscription/resubscription/gifted sub(s)/membership/gifted membership(s) alerts happen
+
+`Tip sound` - Sound file playing when the tip/superchat/supersticker alert happens
+
+`Cheer sound` - Sound file playing when the cheer alert happens
+
+`Raid sound` - Sound file playing when the raid alert happens
+
+`Follow sound volume` - How loud will the sound play. Set to 0 in order to mute
+
+`Sub sound volume` - How loud will the sound play. Set to 0 in order to mute
+
+`Tip sound volume` - How loud will the sound play. Set to 0 in order to mute
+
+`Cheer sound volume` - How loud will the sound play. Set to 0 in order to mute
+
+`Raid sound volume` - How loud will the sound play. Set to 0 in order to mute
+
+# Live Preview
+`Live preview (disable before use)` -
+
+`Regular` - Sends a random message from a regular viewer
+
+`Subscriber` - Sends a random message from a subscriber
+
+`VIP` - Sends a random message from a VIP
+
+`Moderator` - Sends a random message from a Moderator
+
+`Broadcaster` - Sends a random message from a broadcaster
+
+`Emote Only` - Sends a random message which contains only emotes
+
+`Reply` - Sends a random message with a reply attachment
 
 # Fields
 
