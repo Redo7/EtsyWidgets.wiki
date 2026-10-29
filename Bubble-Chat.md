@@ -44,9 +44,9 @@
 
 `Split text animation by:` `Characters` `Words`
 
-`Text animation duration: (s)` -
+`Text animation duration: (s)` - Animation duration of a single character/word
 
-`Text animation offset: (s)` -
+`Text animation offset: (s)` - The amount of time between subsequent animation of characters/words (stagger)
 
 `Text animation Easing:` - The easing function the text animation should use. For visual examples see https://gsap.com/docs/v3/Eases/
 
