@@ -1,3 +1,18 @@
+# Default commands
+
+> [!NOTE]
+> The commands below use `!` as the prefix. The prefix will be different if you change the `Command prefix:` field.
+
+- !goal set `number` - Sets the total goal amount to the number you put in
+  - e.g. `!goal set 100` - X/100
+- !goal current `number` - Sets the current goal amount to the number you put in
+  - e.g. `!goal current 50` - 50/100
+- !goal append `number` - Adds the number of subs to the current goal
+  - e.g. `!goal append 10` - 60/100
+- !goal type `sub OR donation OR cheer OR multi` - Changes goal type
+  - e.g. `!goal type donation` - will make the goal react to donations
+- !goal title `some title here` - Changes goal title
+
 # Setup
 `User currency display:` `Code ex. USD` `Symbol ex. $` - How should the currency symbol be displayed?
 
